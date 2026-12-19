@@ -1,62 +1,12 @@
 # Konstantinos Charalampous
 
-Electrical & Electronic Engineering student at Frederick University, Cyprus.
+Electrical & Electronic Engineering student at Frederick University, Cyprus. I’m building practical skills in RF, software-defined radio, signal processing, and embedded electronics.
 
-I am building toward practical capability in **RF and microwave engineering**, with adjacent interests in **antennas, radar and communications, software-defined radio, signal processing, electronics, PCB design, embedded systems, FPGA, and robotics/control**.
+## Selected work
 
-My goal is to make this GitHub profile evidence-based: not just listing technologies, but documenting what I actually design, build, test, measure, and improve.
+- **[Webcam Frame Acquisition (C++ / OpenCV)](https://github.com/Constantinos333/Portfolio/tree/main/projects/robotics-detection-tracking/phase-01-webcam-capture)** · My Windows test captured 10 valid frames. The write-up includes setup steps and separates the normal capture test from failure cases I haven’t tested.
+- **[Receive-only SDR Lab](https://github.com/Constantinos333/Portfolio#sdr-lab)** · My first planned experiment compares reception of one FM broadcast at two antenna orientations. No RF readings yet.
 
-## Current focus
+I bring experience in manual machining, precision measurement, and technical troubleshooting.
 
-- Electrical engineering foundations: mathematics, physics, circuits, and electronics
-- Software-defined radio and practical RF experimentation
-- Antennas, propagation, communications, and DSP
-- PCB design and engineering measurement
-- Embedded systems and FPGA
-- Technical documentation and reproducible project records
-
-## Current projects
-
-### SDR Lab
-A practical RF learning platform for spectrum observation, radio communications, antennas, propagation, DSP, and later RF measurement.
-
-**Status:** initial lab setup. No physical RF measurements are claimed yet.
-
-### BuildLedger
-A product project for version control and engineering-evidence tracking across physical builds, tests, measurements, and revisions.
-
-**Status:** product specification and architecture planning.
-
-### Engineering Portfolio
-My public portfolio repository, being rebuilt around verifiable engineering work rather than generic skill lists.
-
-[View the Portfolio repository](https://github.com/Constantinos333/Portfolio)
-
-## Technical foundation
-
-- HTML, CSS, and vanilla JavaScript
-- IT support and technical troubleshooting
-- Networking fundamentals from completed CCNA coursework
-- Manual machining and precision measurement
-- Member of the Cyprus Amateur Radio Society (CARS), preparing for the amateur radio licensing examination
-
-## Engineering approach
-
-I try to keep project states explicit:
-
-**PLANNED → DESIGNED → SIMULATED → BUILT → TESTED → MEASURED → VERIFIED**
-
-Those states should not be treated as interchangeable. Where possible, future repositories will include the design decisions, calculations, configurations, test methods, measurements, and evidence behind the work.
-
-## Direction
-
-Long term, I am developing toward work in RF/microwave, defence and space systems, communications, radar, embedded electronics, and related deep-tech engineering.
-
-## Links
-
-- [LinkedIn](https://cy.linkedin.com/in/constantinos-charalampous)
-- [Engineering Portfolio](https://github.com/Constantinos333/Portfolio)
-
----
-
-This profile will evolve alongside my Electrical & Electronic Engineering degree as more work reaches a level that can be demonstrated and verified.
+[Engineering portfolio](https://github.com/Constantinos333/Portfolio) · [LinkedIn](https://cy.linkedin.com/in/constantinos-charalampous)
